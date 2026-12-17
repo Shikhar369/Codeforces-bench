@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "CF Bench \u2014 Codeforces Friends Comparison",
+  "short_name": "CF Bench",
+  "version": "1.1.0",
+  "description": "Compare Codeforces friends right on /friends: 7d/30d/90d solves, submissions, weighted score, rating buckets, and head-to-head upsolve gaps.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://codeforces.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://codeforces.com/friends*",
+        "https://www.codeforces.com/friends*",
+        "https://mirror.codeforces.com/friends*",
+        "https://m1.codeforces.com/friends*",
+        "https://m2.codeforces.com/friends*",
+        "https://m3.codeforces.com/friends*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "CF Bench \u2014 Codeforces Friends Comparison",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

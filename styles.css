@@ -1,0 +1,674 @@
+/* CF Bench v1.1.0 — Scoped Stylesheet
+   Every rule is strictly scoped under #cfb-root so Codeforces global CSS
+   cannot wash out button backgrounds, borders, or typography. */
+
+#cfb-root {
+  --cfb-bg: #ffffff;
+  --cfb-surface: #f8fafc;
+  --cfb-surface-2: #f1f5f9;
+  --cfb-border: #e2e8f0;
+  --cfb-border-strong: #cbd5e1;
+  --cfb-text: #0f172a;
+  --cfb-text-muted: #475569;
+  --cfb-text-faint: #64748b;
+  --cfb-accent: #2563eb;
+  --cfb-accent-hover: #1d4ed8;
+  --cfb-accent-soft: #eff6ff;
+  --cfb-danger: #dc2626;
+  --cfb-danger-soft: #fef2f2;
+  --cfb-success: #059669;
+  --cfb-success-soft: #ecfdf5;
+  --cfb-row-hover: #f8fafc;
+  --cfb-me-bg: #eff6ff;
+  --cfb-shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
+
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif !important;
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+  color: var(--cfb-text) !important;
+  background-color: var(--cfb-bg) !important;
+  border: 1px solid var(--cfb-border) !important;
+  border-radius: 12px !important;
+  box-shadow: var(--cfb-shadow) !important;
+  margin: 0 0 20px 0 !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+  text-align: left !important;
+}
+
+#cfb-root.cfb-dark {
+  --cfb-bg: #0f172a;
+  --cfb-surface: #1e293b;
+  --cfb-surface-2: #263348;
+  --cfb-border: #334155;
+  --cfb-border-strong: #475569;
+  --cfb-text: #f1f5f9;
+  --cfb-text-muted: #cbd5e1;
+  --cfb-text-faint: #94a3b8;
+  --cfb-accent: #3b82f6;
+  --cfb-accent-hover: #2563eb;
+  --cfb-accent-soft: rgba(59, 130, 246, 0.16);
+  --cfb-danger: #f87171;
+  --cfb-danger-soft: rgba(239, 68, 68, 0.15);
+  --cfb-success: #34d399;
+  --cfb-success-soft: rgba(16, 185, 129, 0.15);
+  --cfb-row-hover: #1e293b;
+  --cfb-me-bg: rgba(59, 130, 246, 0.14);
+  --cfb-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+}
+
+#cfb-root *,
+#cfb-root *::before,
+#cfb-root *::after {
+  box-sizing: border-box !important;
+}
+
+/* Header */
+#cfb-root .cfb-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px;
+  background-color: var(--cfb-surface);
+  border-bottom: 1px solid var(--cfb-border);
+}
+
+#cfb-root .cfb-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#cfb-root .cfb-logo {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background-color: #0f172a;
+  display: inline-flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 3px;
+  padding: 6px 5px;
+  flex-shrink: 0;
+}
+
+#cfb-root .cfb-logo span {
+  display: block;
+  width: 4px;
+  border-radius: 2px;
+}
+
+#cfb-root .cfb-title {
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  color: var(--cfb-text) !important;
+  letter-spacing: -0.01em;
+  margin: 0 !important;
+}
+
+#cfb-root .cfb-badge {
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: var(--cfb-accent-soft);
+  color: var(--cfb-accent);
+}
+
+#cfb-root .cfb-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Buttons — High specificity to prevent CF CSS overrides */
+#cfb-root button.cfb-btn {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  height: 34px !important;
+  padding: 0 13px !important;
+  font-family: inherit !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+  color: var(--cfb-text) !important;
+  background-color: var(--cfb-bg) !important;
+  background-image: none !important;
+  border: 1px solid var(--cfb-border-strong) !important;
+  border-radius: 8px !important;
+  text-shadow: none !important;
+  box-shadow: none !important;
+  cursor: pointer !important;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease !important;
+  white-space: nowrap !important;
+}
+
+#cfb-root button.cfb-btn:hover:not(:disabled) {
+  background-color: var(--cfb-surface-2) !important;
+  background-image: none !important;
+  border-color: var(--cfb-accent) !important;
+  color: var(--cfb-text) !important;
+}
+
+#cfb-root button.cfb-btn:focus-visible {
+  outline: 2px solid var(--cfb-accent) !important;
+  outline-offset: 2px !important;
+}
+
+#cfb-root button.cfb-btn:disabled {
+  opacity: 0.55 !important;
+  cursor: not-allowed !important;
+}
+
+#cfb-root button.cfb-btn.cfb-btn-primary {
+  background-color: #2563eb !important;
+  background-image: none !important;
+  border-color: #2563eb !important;
+  color: #ffffff !important;
+}
+
+#cfb-root button.cfb-btn.cfb-btn-primary:hover:not(:disabled) {
+  background-color: #1d4ed8 !important;
+  background-image: none !important;
+  border-color: #1d4ed8 !important;
+  color: #ffffff !important;
+}
+
+#cfb-root button.cfb-btn.cfb-btn-danger {
+  background-color: var(--cfb-danger-soft) !important;
+  background-image: none !important;
+  border-color: var(--cfb-danger) !important;
+  color: var(--cfb-danger) !important;
+}
+
+#cfb-root button.cfb-btn.cfb-btn-ghost {
+  background-color: transparent !important;
+  border-color: transparent !important;
+  color: var(--cfb-text-muted) !important;
+  padding: 0 10px !important;
+}
+
+#cfb-root button.cfb-btn.cfb-btn-ghost:hover:not(:disabled) {
+  background-color: var(--cfb-surface-2) !important;
+  color: var(--cfb-text) !important;
+}
+
+#cfb-root button.cfb-icon-btn {
+  appearance: none !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: 1px solid transparent !important;
+  color: var(--cfb-text-faint) !important;
+  cursor: pointer !important;
+  padding: 3px 6px !important;
+  border-radius: 6px !important;
+  font-size: 12.5px !important;
+  line-height: 1 !important;
+  text-shadow: none !important;
+}
+
+#cfb-root button.cfb-icon-btn:hover {
+  background-color: var(--cfb-surface-2) !important;
+  color: var(--cfb-text) !important;
+}
+
+/* Toolbar & Tabs */
+#cfb-root .cfb-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 20px;
+  background-color: var(--cfb-bg);
+  border-bottom: 1px solid var(--cfb-border);
+}
+
+#cfb-root .cfb-tabs,
+#cfb-root .cfb-segmented {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--cfb-surface-2);
+  padding: 3px;
+  border-radius: 9px;
+  gap: 3px;
+}
+
+#cfb-root button.cfb-tab,
+#cfb-root button.cfb-seg {
+  appearance: none !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  border-radius: 7px !important;
+  padding: 7px 14px !important;
+  font-family: inherit !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+  color: var(--cfb-text-muted) !important;
+  cursor: pointer !important;
+  text-shadow: none !important;
+  box-shadow: none !important;
+  transition: background-color 0.15s ease, color 0.15s ease !important;
+}
+
+#cfb-root button.cfb-seg {
+  padding: 6px 11px !important;
+  font-size: 13px !important;
+}
+
+#cfb-root button.cfb-tab.active,
+#cfb-root button.cfb-seg.active {
+  background-color: var(--cfb-bg) !important;
+  color: var(--cfb-accent) !important;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.1) !important;
+}
+
+#cfb-root .cfb-controls-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+#cfb-root input.cfb-input,
+#cfb-root select.cfb-select {
+  height: 34px !important;
+  padding: 0 11px !important;
+  font-family: inherit !important;
+  font-size: 13.5px !important;
+  color: var(--cfb-text) !important;
+  background-color: var(--cfb-bg) !important;
+  border: 1px solid var(--cfb-border-strong) !important;
+  border-radius: 8px !important;
+  outline: none !important;
+}
+
+#cfb-root input.cfb-input:focus,
+#cfb-root select.cfb-select:focus {
+  border-color: var(--cfb-accent) !important;
+}
+
+#cfb-root label.cfb-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px !important;
+  font-weight: 500;
+  color: var(--cfb-text-muted);
+  cursor: pointer;
+  user-select: none;
+  margin: 0 !important;
+}
+
+#cfb-root label.cfb-toggle input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  accent-color: var(--cfb-accent);
+  margin: 0 !important;
+}
+
+/* Status / Progress Bar */
+#cfb-root .cfb-status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 20px;
+  font-size: 13px !important;
+  color: var(--cfb-text-muted);
+  background-color: var(--cfb-surface);
+  border-bottom: 1px solid var(--cfb-border);
+}
+
+#cfb-root .cfb-progress-track {
+  flex: 1;
+  max-width: 280px;
+  height: 7px;
+  background-color: var(--cfb-surface-2);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+#cfb-root .cfb-progress-fill {
+  height: 100%;
+  background-color: var(--cfb-accent);
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+
+/* Table */
+#cfb-root .cfb-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+#cfb-root table.cfb-table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  margin: 0 !important;
+  font-size: 14px !important;
+  font-variant-numeric: tabular-nums !important;
+}
+
+#cfb-root table.cfb-table thead th {
+  position: sticky;
+  top: 0;
+  background-color: var(--cfb-surface) !important;
+  color: var(--cfb-text-muted) !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.04em !important;
+  padding: 12px 14px !important;
+  border-bottom: 1px solid var(--cfb-border) !important;
+  border-top: none !important;
+  border-left: none !important;
+  border-right: none !important;
+  white-space: nowrap !important;
+  cursor: pointer;
+  user-select: none;
+  text-align: right;
+}
+
+#cfb-root table.cfb-table thead th.left {
+  text-align: left;
+}
+
+#cfb-root table.cfb-table thead th:hover {
+  color: var(--cfb-accent) !important;
+}
+
+#cfb-root table.cfb-table thead th.sorted {
+  color: var(--cfb-accent) !important;
+}
+
+#cfb-root table.cfb-table tbody td {
+  padding: 12px 14px !important;
+  border-bottom: 1px solid var(--cfb-border) !important;
+  border-top: none !important;
+  border-left: none !important;
+  border-right: none !important;
+  color: var(--cfb-text) !important;
+  vertical-align: middle !important;
+  text-align: right;
+  white-space: nowrap;
+}
+
+#cfb-root table.cfb-table tbody td.left {
+  text-align: left;
+}
+
+#cfb-root table.cfb-table tbody tr:hover td {
+  background-color: var(--cfb-row-hover) !important;
+}
+
+#cfb-root table.cfb-table tbody tr.cfb-row-me td {
+  background-color: var(--cfb-me-bg) !important;
+}
+
+#cfb-root .cfb-rank-num {
+  color: var(--cfb-text-faint);
+  font-weight: 600;
+  font-size: 13px;
+}
+
+#cfb-root .cfb-handle-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#cfb-root a.cfb-handle-link {
+  font-size: 14.5px !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+#cfb-root a.cfb-handle-link:hover {
+  text-decoration: underline !important;
+}
+
+#cfb-root .cfb-you-pill {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  padding: 2px 6px;
+  border-radius: 5px;
+  background-color: var(--cfb-accent);
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+#cfb-root .cfb-alias-tag {
+  font-size: 12.5px !important;
+  color: var(--cfb-text-faint);
+  font-weight: 500;
+}
+
+#cfb-root .cfb-sub-meta {
+  font-size: 12px !important;
+  color: var(--cfb-text-faint);
+  margin-left: 5px;
+  font-weight: 500;
+}
+
+#cfb-root .cfb-strong {
+  font-weight: 700;
+}
+
+#cfb-root .cfb-muted {
+  color: var(--cfb-text-faint);
+}
+
+#cfb-root .cfb-add-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 20px;
+  background-color: var(--cfb-surface);
+  font-size: 13px !important;
+  color: var(--cfb-text-muted);
+}
+
+#cfb-root .cfb-add-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Head-to-Head View */
+#cfb-root .cfb-h2h-wrap {
+  padding: 20px;
+}
+
+#cfb-root .cfb-h2h-selectors {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+#cfb-root .cfb-vs-pill {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--cfb-text-faint);
+  padding: 4px 10px;
+  border-radius: 999px;
+  background-color: var(--cfb-surface-2);
+}
+
+#cfb-root .cfb-h2h-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+#cfb-root .cfb-stat-card {
+  background-color: var(--cfb-surface);
+  border: 1px solid var(--cfb-border);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+#cfb-root .cfb-stat-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--cfb-text-faint);
+  margin-bottom: 8px;
+}
+
+#cfb-root .cfb-stat-vals {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+#cfb-root .cfb-win {
+  color: var(--cfb-success);
+}
+
+#cfb-root .cfb-panel {
+  background-color: var(--cfb-surface);
+  border: 1px solid var(--cfb-border);
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+#cfb-root .cfb-panel-title {
+  font-size: 14.5px !important;
+  font-weight: 700 !important;
+  color: var(--cfb-text) !important;
+  margin: 0 0 12px 0 !important;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#cfb-root .cfb-two-col {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+#cfb-root .cfb-gap-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 290px;
+  overflow-y: auto;
+}
+
+#cfb-root .cfb-gap-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  background-color: var(--cfb-bg);
+  border: 1px solid var(--cfb-border);
+  border-radius: 8px;
+  font-size: 13.5px;
+}
+
+#cfb-root .cfb-gap-item a {
+  color: var(--cfb-accent) !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#cfb-root .cfb-gap-item a:hover {
+  text-decoration: underline !important;
+}
+
+#cfb-root .cfb-rating-pill {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background-color: var(--cfb-surface-2);
+  color: var(--cfb-text);
+  flex-shrink: 0;
+}
+
+/* Rating Buckets Bar */
+#cfb-root .cfb-bucket-bar {
+  display: flex;
+  height: 12px;
+  width: 180px;
+  border-radius: 6px;
+  overflow: hidden;
+  background-color: var(--cfb-surface-2);
+  margin-left: auto;
+}
+
+#cfb-root .cfb-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 12px 20px;
+  font-size: 12.5px;
+  color: var(--cfb-text-muted);
+  border-bottom: 1px solid var(--cfb-border);
+  background-color: var(--cfb-surface);
+}
+
+#cfb-root .cfb-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+}
+
+#cfb-root .cfb-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+#cfb-root .cfb-empty {
+  padding: 36px 20px;
+  text-align: center;
+  color: var(--cfb-text-muted);
+  font-size: 14.5px;
+}
+
+/* Official Codeforces Rank Colors */
+#cfb-root .cf-unrated { color: #64748b !important; }
+#cfb-root .cf-newbie { color: #808080 !important; }
+#cfb-root .cf-pupil { color: #008000 !important; }
+#cfb-root .cf-specialist { color: #03a89e !important; }
+#cfb-root .cf-expert { color: #0000ff !important; }
+#cfb-root .cf-cm { color: #aa00aa !important; }
+#cfb-root .cf-master { color: #ff8c00 !important; }
+#cfb-root .cf-gm { color: #ff0000 !important; }
+
+#cfb-root.cfb-dark .cf-newbie { color: #9ca3af !important; }
+#cfb-root.cfb-dark .cf-pupil { color: #4ade80 !important; }
+#cfb-root.cfb-dark .cf-specialist { color: #2dd4bf !important; }
+#cfb-root.cfb-dark .cf-expert { color: #60a5fa !important; }
+#cfb-root.cfb-dark .cf-cm { color: #e879f9 !important; }
+#cfb-root.cfb-dark .cf-master { color: #fb923c !important; }
+#cfb-root.cfb-dark .cf-gm { color: #f87171 !important; }
