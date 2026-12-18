@@ -2,7 +2,7 @@
 
 A lightweight Manifest V3 browser extension that upgrades `codeforces.com/friends` with a fast, sortable comparison dashboard.
 
-[![Install on Microsoft Edge](https://img.shields.io/badge/Microsoft%20Edge-Install%20Extension-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white)](PASTE_YOUR_EDGE_STORE_URL_HERE)
+[![Install on Microsoft Edge](https://img.shields.io/badge/Microsoft%20Edge-Install%20Extension-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/cf-bench-%E2%80%94-codeforces-fri/ppgmhfimejejdboicpojaphplbmfgkbp)
 [![Download Latest Release](https://img.shields.io/badge/Chrome%20%2F%20Brave-Download%20ZIP-181717?style=for-the-badge&logo=github)](https://github.com/Shikhar369/Codeforces-bench/releases/latest)
 
 ![CF Bench Leaderboard](assets/screenshot-1-leaderboard-1280x800.png)
@@ -17,7 +17,7 @@ A lightweight Manifest V3 browser extension that upgrades `codeforces.com/friend
 ## Installation
 
 ### Microsoft Edge (1-Click)
-Install directly from the **[Microsoft Edge Add-ons Store](PASTE_YOUR_EDGE_STORE_URL_HERE)**.
+Install directly from the **[Microsoft Edge Add-ons Store](https://microsoftedge.microsoft.com/addons/detail/cf-bench-%E2%80%94-codeforces-fri/ppgmhfimejejdboicpojaphplbmfgkbp)**.
 
 ### Chrome / Brave / Arc (Manual — 30 seconds)
 1. Download the latest `.zip` from **[Releases](https://github.com/Shikhar369/Codeforces-bench/releases/latest)** and extract it into a folder.
