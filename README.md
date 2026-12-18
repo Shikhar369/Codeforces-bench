@@ -4,7 +4,7 @@ A lightweight Manifest V3 browser extension & userscript that upgrades `codeforc
 
 [![Install on Microsoft Edge](https://img.shields.io/badge/Microsoft%20Edge-Install%20Extension-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/cf-bench-%E2%80%94-codeforces-fri/ppgmhfimejejdboicpojaphplbmfgkbp)
 [![Install on Firefox](https://img.shields.io/badge/Firefox-Install%20Add--on-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/cf-bench/)
-[![Install on Greasy Fork](https://img.shields.io/badge/Chrome%20%2F%20Brave-Userscript%20%281--Click%29-670000?style=for-the-badge&logo=tampermonkey&logoColor=white)](PASTE_GREASYFORK_URL_HERE)
+[![Install on Greasy Fork](https://img.shields.io/badge/Chrome%20%2F%20Brave-Userscript%20%281--Click%29-670000?style=for-the-badge&logo=tampermonkey&logoColor=white)](https://greasyfork.org/en/scripts/611602-cf-bench-codeforces-friends-comparison)
 [![Download Latest Release](https://img.shields.io/badge/Manual%20Install-Download%20ZIP-181717?style=for-the-badge&logo=github)](https://github.com/Shikhar369/Codeforces-bench/releases/latest)
 
 ![CF Bench Leaderboard](assets/screenshot-1-leaderboard-1280x800.png)
@@ -26,7 +26,7 @@ Install directly from **[Firefox Add-ons (AMO)](https://addons.mozilla.org/en-US
 
 ### Chrome / Brave / Arc — Option A: Userscript (1-Click)
 1. Make sure you have **Tampermonkey** or **Violentmonkey** installed.
-2. Click **Install this script** on **[Greasy Fork](PASTE_GREASYFORK_URL_HERE)**.
+2. Click **Install this script** on **[Greasy Fork](https://greasyfork.org/en/scripts/611602-cf-bench-codeforces-friends-comparison)**.
 3. Visit `https://codeforces.com/friends`.
 
 ### Chrome / Brave / Arc — Option B: Manual Extension (30 seconds)
